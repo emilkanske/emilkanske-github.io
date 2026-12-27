@@ -1,29 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
-    <script src="https://cdn.tailwindcss.com"></script>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Untitled Ski Game</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+	<style>
+		body {
+			background-color: #000050;
+			background-image:
+				radial-gradient(#fff 2px, transparent 2px),
+				radial-gradient(#fff 1.5px, transparent 1.5px),
+				radial-gradient(#8fb4e8 1px, transparent 1px);
+			background-size: 170px 190px, 110px 130px, 70px 60px;
+			background-position: 20px 40px, 75px 10px, 0 0;
+			color: #000;
+			font-family: Verdana, Geneva, sans-serif;
+			font-size: 14px;
+		}
+		.window, .button {
+			background: #c0c0c0;
+			border: 2px solid;
+			border-color: #fff #404040 #404040 #fff;
+			box-shadow: 1px 1px 0 1px #000;
+		}
+		.bar { background: linear-gradient(90deg, #000080, #1084d0); color: #fff; font-weight: bold; }
+		.page { background: #fff; border: 2px solid; border-color: #808080 #fff #fff #808080; }
+		h1 {
+			font: italic 900 clamp(28px, 7vw, 44px)/1.05 "Arial Black", Impact, sans-serif;
+			color: #ffd646;
+			text-shadow: 2px 2px 0 #d03020, 4px 4px 0 #000080;
+		}
+		main h2 { color: #000080; font-weight: bold; border-bottom: 2px dotted #000080; }
+		/* 16:9 video plus the row of buttons */
+		.player { position: relative; padding-top: calc(56.25% + 56px); }
+		.player iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+		li { list-style: square; }
+		li::marker { color: #d03020; }
+		.button { display: inline-block; color: #000; font-weight: bold; }
+		.button:active { border-color: #404040 #fff #fff #404040; }
+		.button:focus-visible { outline: 1px dotted #000; outline-offset: -7px; }
+	</style>
 </head>
-<body class="bg-[#F4F7F3]">
-    <object type="image/svg+xml" data="../images/animation.svg" class="-z-10 fixed hidden lg:flex"></object>
-    <div class="w-screen h-screen flex justify-center items-center">
-        <div class="border-2 p-5 rounded-sm border-[#76996e] flex flex-col gap-3 bg-[#F4F7F3]">
-            <div class="flex felx-row items-center gap-2">
-                <p class="text-xl text-[#090B08] font-semibold">Emil</p>
-                <img src="./images/pfp.png" class="w-10">
-            </div>
-            <span class="w-full border-b-2"></span>
-            <div class="flex flex-col gap-2">
-                <p class="text-lg">Projects</p>
-                <span class="w-full border-b-2"></span>
-                <div class="flex flex-row gap-5 items-center">
-                    <p>Minecraft optifine cape proxy</p>
-                    <a href="./pages/Cape.html" class="bg-[#76996e] px-3 py-1 rounded-md font-semibold text-[#F4F7F3] hover:bg-[#76996e90] transition">Here</a>
-                </div>
-            </div>
-        </div>
-    </div>
+<body class="p-4">
+	<main class="window max-w-xl mx-auto my-8 p-1">
+		<div class="bar px-2 py-1">untitled.exe</div>
+		<div class="page mt-1 p-6">
+			<h1>Untitled<br>Ski Game</h1>
+			<p class="mt-6">A physics-based ski and snowboard game for Windows.</p>
+			
+			<h2>Goals</h2>
+			<ul class="pl-5 mt-2 leading-relaxed">
+				<li>Random mountains</li>
+				<li>Skis and snowboard</li>
+				<li>Chairlifts you can ride, hang from and jump off</li>
+				<li>Online multiplayer</li>
+				<li>Drone with replay</li>
+				<li>Weather and day night cycle</li>
+				<li>NPCS that react if you do crazy stuff</li>
+			</ul>
+
+			<h2 class="mt-6">Controls</h2>
+			<p class="mt-2">Controller, keyboard works but its not fun.</p>
+		</div>
+	</main>
+
+	<section class="window max-w-4xl mx-auto my-8 p-1">
+		<h2 class="bar px-2 py-1">Videos</h2>
+		<div class="player mt-1">
+			<iframe src="1.html" title="Video player" allow="autoplay; fullscreen" allowfullscreen></iframe>
+		</div>
+	</section>
 </body>
 </html>
