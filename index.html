@@ -51,8 +51,8 @@
 		.disc img { display: block; width: 100%; height: auto; animation: spin 6s linear infinite; }
 		@keyframes spin { to { transform: rotate(360deg); } }
 		main h2 { color: #000080; font-weight: bold; border-bottom: 2px dotted #000080; }
-		/* 16:9 video plus the row of buttons */
-		.player { position: relative; padding-top: calc(56.25% + 56px); }
+		/* 16:9 video */
+		.player { position: relative; padding-top: 56.25%; }
 		.player iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
 		li { list-style: square; }
 		li::marker { color: #d03020; }
@@ -88,9 +88,9 @@
 	</main>
 
 	<section class="window max-w-4xl mx-auto my-8 p-1">
-		<h2 class="bar px-2 py-1">Videos</h2>
+		<h2 class="bar px-2 py-1">Video</h2>
 		<div class="player mt-1">
-			<iframe src="1.html" title="Video player" allow="autoplay; fullscreen" allowfullscreen></iframe>
+			<iframe src="https://www.youtube-nocookie.com/embed/NJJH5fgHXYc" title="Ski showcase" allow="fullscreen; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 		</div>
 	</section>
 </body>
